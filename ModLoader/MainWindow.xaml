@@ -1,0 +1,73 @@
+﻿<Window x:Class="ModLoader.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ModLoader"
+        mc:Ignorable="d"
+        Title="NANDOR Modpack Loader 1.6.1" Height="750" Width="1500" FontSize="20"
+        WindowStartupLocation="CenterScreen" Icon="shrek.ico">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="0.5*"/>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="0.5*"/>
+        </Grid.ColumnDefinitions>
+        <Grid Grid.Column="0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="0.1*" />
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="0.2*"/>
+            </Grid.RowDefinitions>
+            <StackPanel Grid.Row="0" Background="Azure"></StackPanel>
+            <TextBlock Grid.Row="0" Text="Modpacks:" FontWeight="DemiBold" VerticalAlignment="Center" Margin="2" />
+
+            <ListBox Grid.Row="1" x:Name="modpacks_list" Cursor="Hand" />
+            <DockPanel Grid.Row="2" LastChildFill="True">
+                <Button DockPanel.Dock="Right" x:Name="Add_Modpack" Content="+Modpack" Margin="5" Padding="10,2" HorizontalContentAlignment="Center" Cursor="Hand" Click="Add_Modpack_Click" />
+                <TextBox x:Name="newModpackName" Margin="5" VerticalContentAlignment="Center" />
+            </DockPanel>
+        </Grid>
+        <StackPanel Grid.Column="1" Background="CornflowerBlue"/>
+        <Grid Grid.Column="1" Margin="20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="8*"/>
+                <RowDefinition Height="8*"/>
+                <RowDefinition Height="8*"/>
+                <RowDefinition Height="40*"/>
+                <RowDefinition Height="10*"/>
+                <RowDefinition Height="40*"/>
+            </Grid.RowDefinitions>
+            <TextBlock Grid.Row="0" x:Name="selected_text" Text="Selected : "/>
+            <TextBlock Grid.Row="1" x:Name="version_text" Text="Version : "/>
+            <TextBlock Grid.Row="2" Text="Mods : "/>
+            <ListBox Grid.Row="3" x:Name="selected_modpack_mods_listbox" Cursor="Hand"/>
+
+
+            <StackPanel Grid.Row="4" Orientation="Horizontal" >
+                <Button Margin="5" Content="Load" Padding="40 0 40 0" HorizontalAlignment="Stretch" Cursor="Hand" x:Name="Load_Button"/>
+                <Button Margin="5" Content="Delete" Padding="40 0 40 0" HorizontalAlignment="Stretch" Cursor="Hand" x:Name="Delete_Button"/>
+                <Button Margin="5" Content="DelTemps" Padding="40 0 40 0" HorizontalAlignment="Stretch" Cursor="Hand" x:Name="Delete_Temps_Button"/>
+            </StackPanel>
+            <Button Content="+ mods" FontSize="30" FontWeight="Heavy" Grid.Row="6" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Background="Lime"
+                    Cursor="Hand" x:Name="addMods_Button"/>
+            
+
+
+        </Grid>
+        <Grid Grid.Column="2">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="0.1*" />
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="0.2*"/>
+            </Grid.RowDefinitions>
+
+            <StackPanel Grid.Row="0" Background="Azure"></StackPanel>
+            <TextBlock Grid.Row="0" Text="Loaded Modpack:" FontWeight="DemiBold" VerticalAlignment="Center" Margin="2" />
+
+            <ListBox Grid.Row="1" x:Name="loaded_mods_list" Cursor="Hand"/>
+            <Image Source="Shrek.ico" Grid.Row="2" HorizontalAlignment="Stretch"/>
+        </Grid>
+    </Grid>
+</Window>

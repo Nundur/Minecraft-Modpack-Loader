@@ -1,0 +1,15 @@
+C:\Users\Nandi\Desktop\RENDES_SKILLSIT\RENDES_UI\ModLoader\ModLoader\obj\Debug\ModLoader.csproj.AssemblyReference.cache
+C:\Users\Nandi\Desktop\RENDES_SKILLSIT\RENDES_UI\ModLoader\ModLoader\obj\Debug\MainWindow.g.cs
+C:\Users\Nandi\Desktop\RENDES_SKILLSIT\RENDES_UI\ModLoader\ModLoader\obj\Debug\App.g.cs
+C:\Users\Nandi\Desktop\RENDES_SKILLSIT\RENDES_UI\ModLoader\ModLoader\obj\Debug\MainWindow.baml
+C:\Users\Nandi\Desktop\RENDES_SKILLSIT\RENDES_UI\ModLoader\ModLoader\obj\Debug\ModLoader.Properties.Resources.resources
+C:\Users\Nandi\Desktop\RENDES_SKILLSIT\RENDES_UI\ModLoader\ModLoader\obj\Debug\ModLoader.csproj.GenerateResource.cache
+C:\Users\Nandi\Desktop\RENDES_SKILLSIT\RENDES_UI\ModLoader\ModLoader\obj\Debug\ModLoader.csproj.CoreCompileInputs.cache
+C:\Users\Nandi\Desktop\RENDES_SKILLSIT\RENDES_UI\ModLoader\ModLoader\bin\Debug\NANDOR ModLoader.exe.config
+C:\Users\Nandi\Desktop\RENDES_SKILLSIT\RENDES_UI\ModLoader\ModLoader\bin\Debug\NANDOR ModLoader.exe
+C:\Users\Nandi\Desktop\RENDES_SKILLSIT\RENDES_UI\ModLoader\ModLoader\bin\Debug\NANDOR ModLoader.pdb
+C:\Users\Nandi\Desktop\RENDES_SKILLSIT\RENDES_UI\ModLoader\ModLoader\obj\Debug\NANDOR ModLoader_MarkupCompile.cache
+C:\Users\Nandi\Desktop\RENDES_SKILLSIT\RENDES_UI\ModLoader\ModLoader\obj\Debug\NANDOR ModLoader_MarkupCompile.lref
+C:\Users\Nandi\Desktop\RENDES_SKILLSIT\RENDES_UI\ModLoader\ModLoader\obj\Debug\NANDOR ModLoader.g.resources
+C:\Users\Nandi\Desktop\RENDES_SKILLSIT\RENDES_UI\ModLoader\ModLoader\obj\Debug\NANDOR ModLoader.exe
+C:\Users\Nandi\Desktop\RENDES_SKILLSIT\RENDES_UI\ModLoader\ModLoader\obj\Debug\NANDOR ModLoader.pdb
